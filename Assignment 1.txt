@@ -1,0 +1,16 @@
+Assignments
+ 
+
+ 
+
+Create a “Portfolio Website” with 4 pages: Home, About, Projects, Contact.
+
+Add at least 3 links in your site that navigate between pages.
+
+Insert 2 images with proper alt text.
+
+Create a form on the Contact page with fields: Name, Email, Subject, Message.
+
+Use tables to display your top 3 favorite movies or books.
+
+ 
